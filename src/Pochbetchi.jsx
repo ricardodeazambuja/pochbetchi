@@ -25,7 +25,7 @@ import {
 import { getGrowthStage, getMood } from './engine/gameLogic';
 
 // Helper to create default state (used for reset)
-const createDefaultState = (name = 'Pochbetchi') => {
+const createDefaultState = (name = 'Pochibete') => {
   const dna = generateDNA();
   return {
     pet: { name, dna, stats: { hunger: 80, happiness: 80, energy: 80, health: 100 }, isSleeping: false, isDead: false },

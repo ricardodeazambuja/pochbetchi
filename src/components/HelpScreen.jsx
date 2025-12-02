@@ -12,7 +12,7 @@ const HelpScreen = ({ onClose }) => {
       >
         {/* Header */}
         <div className="bg-gradient-to-r from-pink-500 to-purple-500 p-3 flex justify-between items-center">
-          <h2 className="text-white font-bold text-lg">📖 Pochbetchi Guide</h2>
+          <h2 className="text-white font-bold text-lg">📖 Pochibete Guide</h2>
           <button onClick={onClose} className="text-white hover:text-gray-200 text-2xl leading-none">&times;</button>
         </div>
         
@@ -228,7 +228,8 @@ const HelpScreen = ({ onClose }) => {
         {/* Footer */}
         <div className="border-t border-gray-200 p-3 bg-gray-50">
           <p className="text-center text-xs text-gray-500">
-            🍁 Pochbetchi - A French-Canadian Virtual Pet 🍁
+            🍁 Pochibete - Your Canadian Virtual Pet 🍁<br/>
+            <span className="text-[10px]">(From French: Poche 'Pocket' + Bête 'Pet')</span>
           </p>
         </div>
       </div>

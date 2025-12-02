@@ -1,8 +1,8 @@
 // Game Constants
 export const TICK_INTERVAL_MS = 1000;
 export const SAVE_INTERVAL_MS = 30000; // Real-time save interval (30s)
-export const STORAGE_KEY = 'pochbetchi-save-v3';
-export const STORAGE_KEY_HISTORY = 'pochbetchi-history-v1';
+export const STORAGE_KEY = 'pochibete-save-v3';
+export const STORAGE_KEY_HISTORY = 'pochibete-history-v1';
 
 // Stats Constants - Slower decay for realistic timelines
 // 100 hunger / 0.005 per sec = 20,000 sec = ~5.5 hours

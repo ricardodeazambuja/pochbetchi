@@ -1,10 +1,15 @@
-# Pochbetchi 🍁
+# Pochibete 🍁
+*(From French: "Poche" for Pocket/Pouch and "Bête" for Beast/Pet)*
 
 A persistent, browser-based virtual pet game with unique procedural generation.
 
+<<<<<<< Updated upstream
 ![Pochbetchi Screenshot](/public/pochbetchi.png)
+=======
+![Pochibete Screenshot](/pochibete.png)
+>>>>>>> Stashed changes
 
-**[Play Live Demo](https://ricardodeazambuja.com/pochbetchi/)**
+**[Play Live Demo](https://your-username.github.io/pochibete/)**
 
 ## Features
 

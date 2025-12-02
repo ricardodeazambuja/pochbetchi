@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 
 const DEFAULT_NAMES = [
-  'Pochbetchi', 'Blep', 'Mochi', 'Nugget', 'Pip', 'Spud', 'Waffles', 'Bean', 'Tofu', 'Pebble',
+  'Blep', 'Mochi', 'Nugget', 'Pip', 'Spud', 'Waffles', 'Bean', 'Tofu', 'Pebble',
   'Poutine', 'Timbits', 'Maple', 'Gumbo', 'Sushi', 'Kimchi', 'Toast', 'Bagel', 'Croissant',
   'Bloop', 'Squeak', 'Noodle', 'Fuzz', 'Boing', 'Zoom', 'Glitch', 'Pixel', 'Gizmo',
   'Chou', 'Minou', 'Patate', 'Ti-Loup', 'Bubbles', 'Spark', 'Cloud', 'Squish', 'Jelly',
