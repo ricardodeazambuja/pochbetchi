@@ -3,11 +3,7 @@
 
 A persistent, browser-based virtual pet game with unique procedural generation.
 
-<<<<<<< Updated upstream
-![Pochbetchi Screenshot](/public/pochbetchi.png)
-=======
 ![Pochibete Screenshot](/pochibete.png)
->>>>>>> Stashed changes
 
 **[Play Live Demo](https://your-username.github.io/pochibete/)**
 
@@ -18,7 +14,7 @@ A persistent, browser-based virtual pet game with unique procedural generation.
 *   **Life Cycle:** Watch your pet evolve from an egg to a unique adult form over 7 real-time days.
 *   **Hall of Memories:** Keep a history of all your past pets.
 *   **Responsive:** Works great on mobile and desktop.
-*   **Installable:** Add Pochbetchi to your home screen for an app-like experience on mobile.
+*   **Installable:** Add Pochibete to your home screen for an app-like experience on mobile.
 
 ## How to Play
 
