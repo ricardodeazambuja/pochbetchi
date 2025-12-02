@@ -2,7 +2,7 @@
 
 A persistent, browser-based virtual pet game with unique procedural generation.
 
-![Pochbetchi Screenshot](/pochbetchi.png)
+![Pochbetchi Screenshot](/public/pochbetchi.png)
 
 **[Play Live Demo](https://ricardodeazambuja.com/pochbetchi/)**
 
