@@ -3,9 +3,9 @@
 
 A persistent, browser-based virtual pet game with unique procedural generation.
 
-![Pochibete Screenshot](/pochibete.png)
+![Pochibete Screenshot](/public/pochibete.png)
 
-**[Play Live Demo](https://your-username.github.io/pochibete/)**
+**[Play Live Demo](https://ricardodeazambuja.com/pochibete/)**
 
 ## Features
 
